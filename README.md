@@ -34,12 +34,12 @@ Aplicação web desenvolvida para apoiar o acompanhamento escolar, a gestão de 
 
 ## Tecnologias Utilizadas
 
-* **React** (Biblioteca principal para construção da interface)
-* **Vite** (Bundler e ambiente de desenvolvimento rápido)
-* **JavaScript (ES6+)**
-* **CSS3** (`index.css` / estilização modular)
-
-*(Nota: Caso utilize Tailwind CSS, Lucide Icons ou React Router, adicione-os nesta lista).*
+* **React** — Biblioteca principal para construção da interface
+* **Vite** — Bundler e ambiente de desenvolvimento rápido
+* **Tailwind CSS** — Framework CSS utilitário para estilização e design responsivo
+* **Lucide React** — Biblioteca de ícones para a interface
+* **JavaScript (ES6+)** — Lógica e manipulação de estado da aplicação
+* **CSS3** — Estilização e layout responsivo
 
 ---
 
@@ -49,6 +49,7 @@ Aplicação web desenvolvida para apoiar o acompanhamento escolar, a gestão de 
 acolher-app/
 ├── index.html
 ├── package.json
+├── .gitignore
 ├── vite.config.js
 └── src/
     ├── components/
